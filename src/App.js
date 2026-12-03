@@ -7,7 +7,7 @@ import { useState } from 'react';
 import firebase from './utils/firebase';
 import axios from 'axios';
 import twinwall from './twinwall.jpg';
-import ResumeSection from './ResumeSection'; // Imported the new Resume component
+import ResumeSection from './ResumeSection'; // Imported the Resume component
 
 const { TextArea } = Input;
 
@@ -444,7 +444,6 @@ function App() {
                   About
                 </a>
               </li>
-              {/* Added Resume Nav Link */}
               <li className='nav-item mx-0 mx-lg-1'>
                 <a
                   className='nav-link py-3 px-0 px-lg-3 rounded'
@@ -610,51 +609,146 @@ function App() {
         </div>
       </section>
 
+      {/* NEW ABOUT SECTION */}
       <section
         className='bg-primary text-white mb-0'
         id='about'
         style={{
           background:
             'url(https://www.desktopbackground.org/download/2560x1440/2012/02/14/343740_vector-xray-hipster-characters-jthree-concepts-jared_2560x1600_h.jpg)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed',
         }}
       >
+        <div style={{
+          background: 'rgba(15, 15, 22, 0.85)',
+        }}>
         <div
           className='container'
           style={{
-            background: 'rgba(0,0,0,0.7)',
-            maxWidth: '100%',
+            // background: 'rgba(15, 15, 22, 0.85)',
+            // maxWidth: '100%',
             height: '100%',
             paddingTop: '7rem',
             paddingBottom: '7rem',
           }}
         >
-          <h2 className='page-section-heading text-center text-uppercase text-white'>
-            About
+          <h2 className='page-section-heading text-center text-uppercase text-white mb-0'>
+            About Me
           </h2>
           <div className='divider-custom divider-light'>
             <div className='divider-custom-line' />
             <div className='divider-custom-icon'>
-              <i className='fas fa-star' />
+              <i className='fas fa-user-astronaut' />
             </div>
             <div className='divider-custom-line' />
           </div>
-          <div className='row'>
-            <div className='col-lg-4 ms-auto'>
-              <p className='lead'>
-                I am a react/frontend developer with more than 6 years of
-                experience.
+          
+          <div className='row mt-4' style={{ textAlign: 'left' }}>
+            <div className='col-lg-7 mb-4 mb-lg-0'>
+              <h4 className="mb-4" style={{ color: '#c31432', fontWeight: 'bold' }}>
+                Building scalable, high-performance digital experiences.
+              </h4>
+              <p className='lead text-light' style={{ fontSize: '1.1rem', lineHeight: '1.8' }}>
+                I am a Frontend Developer with <strong>6+ years of experience</strong> specializing in building scalable web and mobile applications. My core stack revolves around <strong>React, React Native, Redux, and TypeScript</strong>.
               </p>
+              <p className='lead text-light' style={{ fontSize: '1.1rem', lineHeight: '1.8' }}>
+                Over the years, I have had the privilege of delivering high-impact digital platforms for the <strong>Government of India</strong>, enterprise call-center systems, travel booking products for the Middle East, and consumer social apps. I have a strong focus on clean UI architecture, seamless API integration, and cross-platform performance optimization.
+              </p>
+              <p className='lead text-light' style={{ fontSize: '1.1rem', lineHeight: '1.8' }}>
+                Whether it's crafting complex enterprise dashboards or engaging consumer mobile apps, I thrive on turning complex problems into elegant, user-friendly solutions.
+              </p>
+              
+              <div className="mt-4">
+                <a
+                  href="#contact"
+                  className="btn btn-lg me-3 mb-2"
+                  style={{
+                    background: 'linear-gradient(to right, #240b36, #c31432)',
+                    color: '#fff',
+                    border: 'none',
+                    borderRadius: '30px',
+                    padding: '10px 30px',
+                    fontWeight: 'bold'
+                  }}
+                >
+                  Hire Me
+                </a>
+                <a
+                  href="/Souvik_Das_2026_CV_Final.pdf" 
+                  download
+                  className="btn btn-outline-light btn-lg mb-2"
+                  style={{ borderRadius: '30px', padding: '10px 30px', fontWeight: 'bold' }}
+                >
+                  <i className="fas fa-download me-2"></i> Download CV
+                </a>
+              </div>
             </div>
-            <div className='col-lg-4 me-auto'>
-              <p className='lead'>
-                I can work with UI logic and frontend design
-              </p>
+
+            <div className='col-lg-5'>
+              <div
+                className='p-4'
+                style={{
+                  background: 'rgba(255, 255, 255, 0.05)',
+                  backdropFilter: 'blur(10px)',
+                  borderRadius: '15px',
+                  border: '1px solid rgba(255, 255, 255, 0.1)',
+                  boxShadow: '0 8px 32px 0 rgba(0, 0, 0, 0.37)',
+                }}
+              >
+                <h5 className="text-uppercase mb-4 text-center" style={{ color: '#fff', letterSpacing: '1px' }}>
+                  Core Competencies
+                </h5>
+                
+                <div className="d-flex flex-wrap gap-2 justify-content-center">
+                  {['React', 'React Native', 'TypeScript', 'Redux', 'JavaScript (ES6+)', 'REST APIs', 'Tailwind CSS', 'Bootstrap', 'Material UI', 'Ant Design', 'Performance Optimization'].map((skill, index) => (
+                    <span 
+                      key={index}
+                      className="badge"
+                      style={{
+                        backgroundColor: 'rgba(195, 20, 50, 0.2)',
+                        color: '#ff8a9f',
+                        border: '1px solid #c31432',
+                        padding: '8px 15px',
+                        fontSize: '0.9rem',
+                        borderRadius: '20px',
+                        fontWeight: '500'
+                      }}
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+
+                <hr style={{ borderColor: 'rgba(255,255,255,0.2)', margin: '25px 0' }} />
+
+                <div className="row text-center">
+                  <div className="col-6 mb-3">
+                    <h2 style={{ color: '#c31432', fontWeight: 'bold', marginBottom: '0' }}>6+</h2>
+                    <small className="text-muted text-uppercase" style={{ fontSize: '0.8rem', letterSpacing: '1px' }}>Years Experience</small>
+                  </div>
+                  <div className="col-6 mb-3">
+                    <h2 style={{ color: '#c31432', fontWeight: 'bold', marginBottom: '0' }}>15+</h2>
+                    <small className="text-muted text-uppercase" style={{ fontSize: '0.8rem', letterSpacing: '1px' }}>Projects Delivered</small>
+                  </div>
+                  <div className="col-6">
+                    <h2 style={{ color: '#c31432', fontWeight: 'bold', marginBottom: '0' }}>5+</h2>
+                    <small className="text-muted text-uppercase" style={{ fontSize: '0.8rem', letterSpacing: '1px' }}>Enterprise Apps</small>
+                  </div>
+                  <div className="col-6">
+                    <h2 style={{ color: '#c31432', fontWeight: 'bold', marginBottom: '0' }}>Gov</h2>
+                    <small className="text-muted text-uppercase" style={{ fontSize: '0.8rem', letterSpacing: '1px' }}>Of India Projects</small>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
+        </div>
       </section>
 
-      {/* NEW RESUME SECTION */}
+      {/* RESUME SECTION */}
       <ResumeSection />
 
       <section className='page-section' id='contact'>

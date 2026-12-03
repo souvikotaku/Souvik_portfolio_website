@@ -95,7 +95,7 @@ const ResumeSection = () => {
                 </p>
                 <ul
                   className='text-muted'
-                  style={{ fontSize: '15px', color: '#a1a1aa' }}
+                  style={{ fontSize: '15px', color: '#a1a1aa', textAlign: 'justify' }}
                 >
                   <li>
                     Building a full-featured email marketing platform
@@ -117,7 +117,7 @@ const ResumeSection = () => {
                 </p>
                 <ul
                   className='text-muted'
-                  style={{ fontSize: '15px', color: '#a1a1aa' }}
+                  style={{ fontSize: '15px', color: '#a1a1aa', textAlign: 'justify' }}
                 >
                   <li>
                     Developed the Android version of Karma League — a social
@@ -139,7 +139,7 @@ const ResumeSection = () => {
                 </p>
                 <ul
                   className='text-muted'
-                  style={{ fontSize: '15px', color: '#a1a1aa' }}
+                  style={{ fontSize: '15px', color: '#a1a1aa' , textAlign: 'justify'}}
                 >
                   <li>
                     Owned development of Scheduler — an internal portal used by
@@ -167,7 +167,7 @@ const ResumeSection = () => {
                 </p>
                 <ul
                   className='text-muted'
-                  style={{ fontSize: '15px', color: '#a1a1aa' }}
+                  style={{ fontSize: '15px', color: '#a1a1aa', textAlign: 'justify' }}
                 >
                   <li>
                     Key contributor to multiple high-visibility platforms for
@@ -195,7 +195,7 @@ const ResumeSection = () => {
                 </p>
                 <ul
                   className='text-muted'
-                  style={{ fontSize: '15px', color: '#a1a1aa' }}
+                  style={{ fontSize: '15px', color: '#a1a1aa', textAlign: 'justify' }}
                 >
                   <li>
                     Developed hotel and flight booking experiences for the
@@ -218,7 +218,7 @@ const ResumeSection = () => {
                 </p>
                 <ul
                   className='text-muted'
-                  style={{ fontSize: '15px', color: '#a1a1aa' }}
+                  style={{ fontSize: '15px', color: '#a1a1aa', textAlign: 'justify' }}
                 >
                   <li>
                     Built exam admission portals for Indian education clients
