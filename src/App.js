@@ -7,6 +7,7 @@ import { useState } from 'react';
 import firebase from './utils/firebase';
 import axios from 'axios';
 import twinwall from './twinwall.jpg';
+import ResumeSection from './ResumeSection'; // Imported the new Resume component
 
 const { TextArea } = Input;
 
@@ -88,30 +89,30 @@ function App() {
     console.log('Failed:', errorInfo);
   };
 
- const companyArray = [
-  {
-    id: 3,
-    name: 'KarmaLeague android app',
-    img: '/img/portfolio/karmaleague.png',
-  },
-  { id: 4, name: 'CITIIS', img: '/img/portfolio/citiis.png' },
-  { id: 5, name: 'MAARG', img: '/img/portfolio/maarg.png' },
-  { id: 6, name: 'MOTHER OF DEMOCRACY', img: '/img/portfolio/mod.png' },
-  { id: 7, name: 'SENGOL', img: '/img/portfolio/sengol.png' },
-  { id: 8, name: 'SANSAD KI KALA', img: '/img/portfolio/sansad.png' },
-  { id: 9, name: 'SANKALA', img: '/img/portfolio/sankala.png' },
-  { id: 10, name: 'SENSEZ9', img: '/img/portfolio/sensez.jpg' },
-  {
-    id: 11,
-    name: 'LOOM FREIGHT',
-    img: '/img/portfolio/loomfreight.jpg',
-  },
-  {
-    id: 12,
-    name: 'ARSH INDUSTRIES',
-    img: '/img/portfolio/arshindustries.jpg',
-  },
-];
+  const companyArray = [
+    {
+      id: 3,
+      name: 'KarmaLeague android app',
+      img: '/img/portfolio/karmaleague.png',
+    },
+    { id: 4, name: 'CITIIS', img: '/img/portfolio/citiis.png' },
+    { id: 5, name: 'MAARG', img: '/img/portfolio/maarg.png' },
+    { id: 6, name: 'MOTHER OF DEMOCRACY', img: '/img/portfolio/mod.png' },
+    { id: 7, name: 'SENGOL', img: '/img/portfolio/sengol.png' },
+    { id: 8, name: 'SANSAD KI KALA', img: '/img/portfolio/sansad.png' },
+    { id: 9, name: 'SANKALA', img: '/img/portfolio/sankala.png' },
+    { id: 10, name: 'SENSEZ9', img: '/img/portfolio/sensez.jpg' },
+    {
+      id: 11,
+      name: 'LOOM FREIGHT',
+      img: '/img/portfolio/loomfreight.jpg',
+    },
+    {
+      id: 12,
+      name: 'ARSH INDUSTRIES',
+      img: '/img/portfolio/arshindustries.jpg',
+    },
+  ];
 
   const companyModalArray = [
     {
@@ -187,23 +188,23 @@ function App() {
       url: 'https://sensez9.tech/',
     },
     {
-  id: 11,
-  name: 'LOOM FREIGHT',
-  img: '/img/portfolio/loomfreight.jpg',
-  isApp: false,
-  description:
-    'This is the website for Loom Freight. With 37 years of combined experience, they deliver dependable logistics and project management solutions. They focus on reliable coordination, efficient solutions, and personal attention to serve sectors like oil and gas, petrochemical, pharmaceutical, and power.',
-  url: 'https://loomfreight.com/',
-},
-{
-  id: 12,
-  name: 'ARSH INDUSTRIES',
-  img: '/img/portfolio/arshindustries.jpg',
-  isApp: false,
-  description:
-    'This is the website for ARSH Industries. Based in the UAE, they are a manufacturer of premium tipping paper and cigarette packaging solutions, trusted by global brands for their precision, consistency, and quality.',
-  url: 'https://arshindustries.net/',
-},
+      id: 11,
+      name: 'LOOM FREIGHT',
+      img: '/img/portfolio/loomfreight.jpg',
+      isApp: false,
+      description:
+        'This is the website for Loom Freight. With 37 years of combined experience, they deliver dependable logistics and project management solutions. They focus on reliable coordination, efficient solutions, and personal attention to serve sectors like oil and gas, petrochemical, pharmaceutical, and power.',
+      url: 'https://loomfreight.com/',
+    },
+    {
+      id: 12,
+      name: 'ARSH INDUSTRIES',
+      img: '/img/portfolio/arshindustries.jpg',
+      isApp: false,
+      description:
+        'This is the website for ARSH Industries. Based in the UAE, they are a manufacturer of premium tipping paper and cigarette packaging solutions, trusted by global brands for their precision, consistency, and quality.',
+      url: 'https://arshindustries.net/',
+    },
   ];
 
   const personalArray = [
@@ -443,6 +444,15 @@ function App() {
                   About
                 </a>
               </li>
+              {/* Added Resume Nav Link */}
+              <li className='nav-item mx-0 mx-lg-1'>
+                <a
+                  className='nav-link py-3 px-0 px-lg-3 rounded'
+                  href='#resume'
+                >
+                  Resume
+                </a>
+              </li>
               <li className='nav-item mx-0 mx-lg-1'>
                 <a
                   className='nav-link py-3 px-0 px-lg-3 rounded'
@@ -631,7 +641,7 @@ function App() {
           <div className='row'>
             <div className='col-lg-4 ms-auto'>
               <p className='lead'>
-                I am a react/frontend developer with more than 5 years of
+                I am a react/frontend developer with more than 6 years of
                 experience.
               </p>
             </div>
@@ -643,6 +653,9 @@ function App() {
           </div>
         </div>
       </section>
+
+      {/* NEW RESUME SECTION */}
+      <ResumeSection />
 
       <section className='page-section' id='contact'>
         <div className='container'>
@@ -748,6 +761,7 @@ function App() {
                 className='btn btn-outline-light btn-social mx-1'
                 href='https://www.facebook.com/souviksvartblod/'
                 target='_blank'
+                rel='noreferrer'
               >
                 <i className='fab fa-fw fa-facebook-f' />
               </a>
@@ -755,6 +769,7 @@ function App() {
                 className='btn btn-outline-light btn-social mx-1'
                 href='https://github.com/souvikotaku'
                 target='_blank'
+                rel='noreferrer'
               >
                 <i className='fab fa-fw fa-github' />
               </a>
@@ -762,6 +777,7 @@ function App() {
                 className='btn btn-outline-light btn-social mx-1'
                 href='https://www.linkedin.com/in/souvik-das-42139220/'
                 target='_blank'
+                rel='noreferrer'
               >
                 <i className='fab fa-fw fa-linkedin-in' />
               </a>
@@ -769,6 +785,7 @@ function App() {
                 className='btn btn-outline-light btn-social mx-1'
                 href='https://www.instagram.com/souvikotaku/'
                 target='_blank'
+                rel='noreferrer'
               >
                 <i className='fab fa-fw fa-instagram' />
               </a>
@@ -789,7 +806,7 @@ function App() {
 
       <div className='copyright py-4 text-center text-white'>
         <div className='container'>
-          <small>Copyright © Souvik Das 2021</small>
+          <small>Copyright © Souvik Das 2026</small>
         </div>
       </div>
 
@@ -843,6 +860,7 @@ function App() {
                           className='btn btn-secondary btn-lg'
                           role='button'
                           target='_blank'
+                          rel='noreferrer'
                         >
                           {item?.isApp
                             ? 'Play Store link'
@@ -908,6 +926,7 @@ function App() {
                           className='btn btn-primary btn-lg'
                           role='button'
                           target='_blank'
+                          rel='noreferrer'
                         >
                           Source Code
                         </a>
@@ -917,6 +936,7 @@ function App() {
                             className='btn btn-secondary btn-lg'
                             role='button'
                             target='_blank'
+                            rel='noreferrer'
                           >
                             {item?.liveUrlText || 'Live app link'}
                           </a>
