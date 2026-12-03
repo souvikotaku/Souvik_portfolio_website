@@ -88,20 +88,30 @@ function App() {
     console.log('Failed:', errorInfo);
   };
 
-  const companyArray = [
-    {
-      id: 3,
-      name: 'KarmaLeague android app',
-      img: '/img/portfolio/karmaleague.png',
-    },
-    { id: 4, name: 'CITIIS', img: '/img/portfolio/citiis.png' },
-    { id: 5, name: 'MAARG', img: '/img/portfolio/maarg.png' },
-    { id: 6, name: 'MOTHER OF DEMOCRACY', img: '/img/portfolio/mod.png' },
-    { id: 7, name: 'SENGOL', img: '/img/portfolio/sengol.png' },
-    { id: 8, name: 'SANSAD KI KALA', img: '/img/portfolio/sansad.png' },
-    { id: 9, name: 'SANKALA', img: '/img/portfolio/sankala.png' },
-    { id: 10, name: 'SENSEZ9', img: '/img/portfolio/sensez.jpg' },
-  ];
+ const companyArray = [
+  {
+    id: 3,
+    name: 'KarmaLeague android app',
+    img: '/img/portfolio/karmaleague.png',
+  },
+  { id: 4, name: 'CITIIS', img: '/img/portfolio/citiis.png' },
+  { id: 5, name: 'MAARG', img: '/img/portfolio/maarg.png' },
+  { id: 6, name: 'MOTHER OF DEMOCRACY', img: '/img/portfolio/mod.png' },
+  { id: 7, name: 'SENGOL', img: '/img/portfolio/sengol.png' },
+  { id: 8, name: 'SANSAD KI KALA', img: '/img/portfolio/sansad.png' },
+  { id: 9, name: 'SANKALA', img: '/img/portfolio/sankala.png' },
+  { id: 10, name: 'SENSEZ9', img: '/img/portfolio/sensez.jpg' },
+  {
+    id: 11,
+    name: 'LOOM FREIGHT',
+    img: '/img/portfolio/loomfreight.jpg',
+  },
+  {
+    id: 12,
+    name: 'ARSH INDUSTRIES',
+    img: '/img/portfolio/arshindustries.jpg',
+  },
+];
 
   const companyModalArray = [
     {
@@ -176,6 +186,24 @@ function App() {
         'This is the website for Sensez9. Sensez9 is a mission driven company focused on enhancing the care delivery process through technology.',
       url: 'https://sensez9.tech/',
     },
+    {
+  id: 11,
+  name: 'LOOM FREIGHT',
+  img: '/img/portfolio/loomfreight.jpg',
+  isApp: false,
+  description:
+    'This is the website for Loom Freight. With 37 years of combined experience, they deliver dependable logistics and project management solutions. They focus on reliable coordination, efficient solutions, and personal attention to serve sectors like oil and gas, petrochemical, pharmaceutical, and power.',
+  url: 'https://loomfreight.com/',
+},
+{
+  id: 12,
+  name: 'ARSH INDUSTRIES',
+  img: '/img/portfolio/arshindustries.jpg',
+  isApp: false,
+  description:
+    'This is the website for ARSH Industries. Based in the UAE, they are a manufacturer of premium tipping paper and cigarette packaging solutions, trusted by global brands for their precision, consistency, and quality.',
+  url: 'https://arshindustries.net/',
+},
   ];
 
   const personalArray = [
@@ -477,7 +505,7 @@ function App() {
               className='masthead-subheading font-weight-light mb-0'
               style={{ color: 'white' }}
             >
-              Web/Javascript/Frontend Developer
+              React/React Native/Frontend Developer
             </p>
             <p
               className='masthead-subheading font-weight-light mb-0'
